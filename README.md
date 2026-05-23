@@ -1,2 +1,2 @@
 # Wcalculator
-my first application
+my first application program.
